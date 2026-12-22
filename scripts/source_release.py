@@ -10,7 +10,12 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 ROOT = Path(__file__).resolve().parents[1]
 ART = "docs/images/preferences.png"
 ART_HASH = "c0a96901de07a25f3c64d47b44d647a5f45588d204de8a2195525723169315cd"
-EXIF_TREE = "86fef9f78fd1ebae39e27287b2f0cca864ff87b2"
+# Both reviewed snapshots have the same files and modes. Windows Git
+# exported 464 text files with CRLF in the public 0.5.0 source archive.
+EXIF_TREES = {
+    "86fef9f78fd1ebae39e27287b2f0cca864ff87b2",  # original LF tree
+    "f1cb730cfc09382b84f4a9d703a08d68538a0f76",  # published CRLF tree
+}
 EXIF = "resources/exiftool"
 DOCUMENTS = {
     ".gitignore", "README.md", "requirements.lock", "pyproject.toml",
@@ -56,7 +61,7 @@ def build():
     paths = [*sorted(REQUIRED), "src/frameflow", "tests", EXIF]
     if git("status", "--porcelain", "--untracked-files=all", "--", *paths):
         raise RuntimeError("Commit or review pending release-file changes first.")
-    if git("rev-parse", f"{rev}:{EXIF}").strip().decode() != EXIF_TREE:
+    if git("rev-parse", f"{rev}:{EXIF}").strip().decode() not in EXIF_TREES:
         raise RuntimeError("Review the changed ExifTool tree before publishing it.")
     raw = git("archive", "--format=zip", rev, "--", *paths)
     with ZipFile(BytesIO(raw)) as archive:
