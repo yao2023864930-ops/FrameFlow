@@ -1,0 +1,2 @@
+# Treat the bundled ExifTool distribution as a third-party dependency.
+resources/exiftool/** linguist-vendored

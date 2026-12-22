@@ -1,4 +1,6 @@
-# FrameFlow 0.5.0
+# <img src="src/frameflow/ui/assets/frameflow.svg" width="40" height="40" alt="" align="center"> FrameFlow 0.5.0
+
+**[↓ 下载 Windows x64 安装包 · 48.08 MiB](https://github.com/yao2023864930-ops/FrameFlow/releases/download/v0.5.0/FrameFlow-0.5.0-Setup-x64.exe)**　·　[版本说明与 SHA-256 校验](https://github.com/yao2023864930-ops/FrameFlow/releases/tag/v0.5.0)　·　[下载源码](https://github.com/yao2023864930-ops/FrameFlow/releases/download/v0.5.0/FrameFlow-0.5.0-Source.zip)
 
 FrameFlow 是一款面向活动报道、会议和校园摄影的 Windows RAW 选片工具。插卡后可以直接浏览、放大检查、按星级挑片，再把选中的照片复制到电脑或交给 Lightroom。人工选片和导出可以离线完成。
 
