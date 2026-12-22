@@ -1,0 +1,68 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# App data / artifacts
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+*.db-journal
+*.log
+*.bak
+settings.ini
+*.lnk
+artifacts/
+backups/
+cache/
+logs/
+private/
+samples/
+*_work/
+*.docx
+*.xlsx
+docs/screenshots/*.png
+!docs/screenshots/.gitkeep
+
+# Originals, previews and Lightroom records. Only the synthetic settings demo ships.
+*.[Nn][Ee][Ff]
+*.[Aa][Rr][Ww]
+*.[Cc][Rr][23]
+*.[Dd][Nn][Gg]
+*.[Rr][Aa][Ww]
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.[Tt][Ii][Ff]*
+*.[Hh][Ee][Ii][Cc]
+*.[Pp][Nn][Gg]
+*.[Xx][Mm][Pp]
+*.[Aa][Cc][Rr]
+*.lrcat*
+!docs/images/preferences.png
+
+# Build output
+build/
+dist/
+*.spec
+!scripts/frameflow-windows.spec
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local env / secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pfx
+*.p12
+*.pem
+*.token
+credentials*.json
+secrets*.json

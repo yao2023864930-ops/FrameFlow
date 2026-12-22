@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <linearGradient id="night" x1="0%" y1="0%" x2="67%" y2="100%">
+      <stop stop-color="#234894"/><stop offset=".46" stop-color="#0e2257"/><stop offset="1" stop-color="#081132"/>
+    </linearGradient>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="93%" y2="100%">
+      <stop stop-color="#98ffef"/><stop offset=".5" stop-color="#37d6ff"/><stop offset="1" stop-color="#2675ff"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0%" y1="0%" x2="81%" y2="100%">
+      <stop stop-color="#12e6f1"/><stop offset=".54" stop-color="#377aff"/><stop offset="1" stop-color="#6142f6"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" y1="30%" x2="100%" y2="65%">
+      <stop stop-color="#4f65ff"/><stop offset=".53" stop-color="#997aff"/><stop offset="1" stop-color="#ffadcf"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="15%" y1="0%" x2="70%" y2="100%">
+      <stop stop-color="#9adfff" stop-opacity=".55"/><stop offset=".48" stop-color="#6c95ff" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#938bff" stop-opacity=".45"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#night)" stroke="url(#rim)" stroke-width="2" d="M128 5C178 5 206 5 226 25S251 78 251 128 249 209 228 230 176 251 128 251 49 249 27 227 5 178 5 128 7 47 28 26 79 5 128 5Z"/>
+  <path fill="url(#sky)" d="M43 150V92Q43 47 88 47H144C153 47 157 58 150 64L135 78H92Q74 78 74 96V121Z"/>
+  <path fill="url(#sea)" d="M43 148L97 102Q120 83 144 104L207 160C218 170 209 198 186 205L137 191L86 186L49 185Q43 177 43 162Z"/>
+  <path fill="url(#wave)" d="M46 175C64 162 76 157 92 158 118 160 129 180 156 177 177 175 193 153 213 132V166Q213 209 170 209H86Q53 209 46 175Z"/>
+  <path fill="#fff" fill-opacity=".4" d="M46 175C72 154 89 152 114 164S155 188 182 165C155 193 133 179 111 169S68 158 46 175Z"/>
+  <path fill="#fff4c9" d="M188 40C190 33 195 33 197 40 202 60 206 67 226 72 233 74 233 79 226 81 206 86 202 92 197 113 195 120 190 120 188 113 183 92 179 86 159 81 152 79 152 74 159 72 179 67 183 60 188 40Z"/>
+</svg>
